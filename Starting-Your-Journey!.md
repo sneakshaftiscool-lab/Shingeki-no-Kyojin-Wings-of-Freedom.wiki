@@ -1,6 +1,6 @@
 Thank you for checking out the Shingeki no Kyojin: Wings of Freedom modpack!
 
-When starting a world you will be greeted with the MCA reborn trait customization menu, once you've been satisfied with your traits you can click complete and choose where you spawn in: I would strongly recommend you pick the shipwreck as it give you the highest chance to spawn next to the **Port** that is required to get into Paradis, however, if you are not averse to exploring then you may choose whatever options you like.
+When starting a world you will be greeted with the MCA reborn trait customization menu, once you've been satisfied with your traits you can click complete and choose where you spawn in: I would strongly recommend you pick the shipwreck as it give you the highest chance to spawn next to the **Port** that is required to get into **Paradis**, however, if you are not averse to exploring then you may choose whatever options you like.
 
 After you have done selecting your spawn, you are then presented with the option to choose your regiment:
 - **The Scouts**: Start with a horse taming kits and medical kits to heal your injuries.
