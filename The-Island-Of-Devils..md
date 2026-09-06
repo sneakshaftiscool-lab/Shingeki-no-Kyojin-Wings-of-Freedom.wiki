@@ -3,6 +3,7 @@ So, you have successfully locate the **Port**? Well congratulation, you can now 
 # Starting At **Paradis**!
 
 Once you have jumped into the portal, you will spawn in the **Paradis** dimension, well done, but there's no time to rest as you spawn titans have already surrounded you.
+
 <img width="384" height="205,4" alt="2026-09-06_16 05 37" src="https://github.com/user-attachments/assets/73ba5b0b-9312-4464-88a1-9b837b1f2466" />
 
 There's a variety of titans that you may encounter with, the most dangerous of them being the abnormals due to their erratic and unusual behavior ( unless you count the Ogre titan).
