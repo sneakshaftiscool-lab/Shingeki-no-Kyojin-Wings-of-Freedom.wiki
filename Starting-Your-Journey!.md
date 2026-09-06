@@ -8,7 +8,13 @@ After you have done selecting your spawn, you are then presented with the option
 - **The Military Police**: Start with some top tier equipment a scoped musket, and cuffs to arrest and maintain order within the wall.
 NOTE: All regiment kits contain ODM gear, and the cloak and uniform of that specific regiment in addition to some gas canisters with the Scouts kit containing more canister than the others.
 
+You should also pay attention to the bloodline that you inherited check from:
+
+# Early Game:
+the movements had completely been revamped in this modpack, with moving, breaking and placing blocks causing your screen to shake and move which could get nauseating and ODM gear is even worse but like the cadets in the anime, you could practice and get use to it before entering the **Paradis **dimension.
+
 Now, your journey really begin if you choose the shipwreck as your spawn point then you are likely to find the **Port** near spawn, if you didnt then you may need to go on an exploration to actually find this strucutre.
+
 <img width="1280" height="500" alt="2026-09-06_15 53 03" src="https://github.com/user-attachments/assets/d6b6d23b-44e9-46b3-80f0-10f4c652435f" />
 _**IMAGE OF THE PORT**_
 
