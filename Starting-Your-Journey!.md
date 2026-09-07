@@ -16,6 +16,7 @@ the movements had completely been revamped in this modpack, with moving, breakin
 Now, your journey really begin if you choose the shipwreck as your spawn point then you are likely to find the **Port** near spawn, if you didnt then you may need to go on an exploration to actually find this structure.
 
 <img width="1280" height="500" alt="2026-09-06_15 53 03" src="https://github.com/user-attachments/assets/d6b6d23b-44e9-46b3-80f0-10f4c652435f" />
+
 _**IMAGE OF THE PORT**_
 
 So you have successfully locate the **Port**? Well congratulation, you can now go into **Paradis** to unlock so many features from the anime that this modpack aims bring into Minecraft. Now, just jump into the portal and you'd be there in no time.
