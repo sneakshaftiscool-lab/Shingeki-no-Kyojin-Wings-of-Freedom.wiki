@@ -11,10 +11,11 @@ NOTE: All regiment kits contain ODM gear, and the cloak and uniform of that spec
 You should also pay attention to the bloodline that you inherited check from:
 
 # Early Game:
-the movements had completely been revamped in this modpack, with moving, breaking and placing blocks causing your screen to shake and move which could get nauseating and ODM gear is even worse but like the cadets in the anime, you could practice and get use to it before entering the **Paradis **dimension.
+the movements had completely been revamped in this modpack, with moving, breaking and placing blocks causing your screen to shake and move which could get nauseating and ODM gear is even worse but like the cadets in the anime, you could practice and get use to it before entering the **Paradis **dimension. It is recommended that you get used to ODM movements before venturing into **Paradis**.
 
-Now, your journey really begin if you choose the shipwreck as your spawn point then you are likely to find the **Port** near spawn, if you didnt then you may need to go on an exploration to actually find this strucutre.
+Now, your journey really begin if you choose the shipwreck as your spawn point then you are likely to find the **Port** near spawn, if you didnt then you may need to go on an exploration to actually find this structure.
 
 <img width="1280" height="500" alt="2026-09-06_15 53 03" src="https://github.com/user-attachments/assets/d6b6d23b-44e9-46b3-80f0-10f4c652435f" />
 _**IMAGE OF THE PORT**_
 
+Now that you have located the port, what's left is gather materials and get ready to jump into the portal
