@@ -1,4 +1,4 @@
-Thank you for checking out the Shingeki no Kyojin: Wings of Freedom modpack!
+**Thank you for checking out the Shingeki no Kyojin: Wings of Freedom modpack!**
 
 When starting a world you will be greeted with the MCA reborn trait customization menu, once you've been satisfied with your traits you can click complete and choose where you spawn in: I would strongly recommend you pick the shipwreck as it give you the highest chance to spawn next to the **Port** that is required to get into **Paradis**, however, if you are not averse to exploring then you may choose whatever options you like.
 
@@ -57,9 +57,15 @@ Once you have put on the _Zeke's Glasses_ and have located the **Titan Shifter**
 
 - PURPLE: WARHAMMER
 
-Now that you have located and identified what titan they have to claim their power you must defeat them in battle first, if you damage them enough, they would eventually transform into.
+Now that you have located and identified what titan they have to claim their power you must defeat them in battle first, if you damage them enough, they would eventually transform into. Additionally, you should also prepare some titan spinal fluid in syringes first so the shifter could run away from you after you have defeated them!
 <img width="1280" height="500" alt="2026-09-06_16 40 51" src="https://github.com/user-attachments/assets/492175cc-04be-4cb3-997b-5931e71e5e5b" />
 
 **WARHAMMER TITAN BOSS BATTLE!**
+
+Once you defeated the titan boss, the **shifter** will fall out with slowness which give you the perfect opportunity to consume them and obtain their abilities now just press shift and right click at the same time while holding the titan spinal fluid syringe in order to become a pure titan, just make sure to be close to the shifter you want to eat and just watch your titan devour the poor **shifter**.
+
+# Obtaining Multiple Titan Powers!
+So you have **titan shifter** powers now, congrats! You could rest peacefully knowing that you are the most powerful titan shifter there is. Or are you? If you want to get your hands on even more power, You can go look for more titan shifters and fight them in order to obtain more skills and abilities ( only if you're an **Attack**, **Female**, or **Armored** titan because as of now they are the only ones that have the "grab" ability)
+Once you have defeated another titan shifter, in your titan form, you could grab them and then press shift and right click at the same time to eat them, at which point, you will absorb their powers and titan form!
 
 
